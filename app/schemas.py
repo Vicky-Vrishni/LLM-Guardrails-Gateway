@@ -4,7 +4,6 @@ from typing import Optional
 class ChatRequest(BaseModel):
     user_input: str
 
-# Fast API code 
 class ChatResponse(BaseModel):
     success: bool
     response: Optional[str] = None
