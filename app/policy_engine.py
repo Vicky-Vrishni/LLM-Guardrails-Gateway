@@ -1,7 +1,7 @@
 import yaml
 import os
  
-# Guardrail Policy engine
+# Guardrail Policy
 class PolicyEngine:
     def __init__(self, policy_path="config/policy.yaml"):
         self.policy_path = policy_path
